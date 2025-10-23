@@ -1,5 +1,7 @@
 <!-- PROJECT LOGO -->
-<h3 align="center">Clash Royale Bot</h3>
+<div align="center">
+  <a id="readme-top"></a>
+  <h3 align="center">Clash Royale Bot</h3>
 
   <p align="center">
     Bot that plays Clash Royale and learns by playing games
